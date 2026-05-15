@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-SelfVerifier Demo - Self-developed three-layer self-verification library.
+AI Self-Correction Skill Pack Demo - Self-developed three-layer self-verification library.
 
 Run: python demo.py
 """
@@ -10,7 +10,7 @@ from selfverifier import SelfVerifier, CommitmentType
 
 def main():
     print("=" * 50)
-    print("SelfVerifier Demo")
+    print("AI Self-Correction Skill Pack Demo")
     print("=" * 50)
 
     # Initialize with anchors

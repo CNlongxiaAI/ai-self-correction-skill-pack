@@ -1,7 +1,7 @@
 from setuptools import setup, find_packages
 
 setup(
-    name="selfverifier",
+    name="ai-self-correction-skill-pack",
     version="1.0.0",
     description="Self-developed three-layer self-verification library for AI agents",
     long_description=open("README.md", encoding="utf-8").read(),
